@@ -1,0 +1,23 @@
+{
+	"name": "taller-pp2",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Proyecto de pruebas con Playwright",
+	"scripts": {
+		"test": "npx playwright test",
+        "show-report": "npx playwright show-report",
+		"test:headed": "npx playwright test --headed",
+		"test:debug": "PWDEBUG=1 npx playwright test",
+		"playwright:install": "npx playwright install"
+	},
+	"devDependencies": {
+		"@playwright/test": "^1.56.1"
+	},
+	"main": "index.js",
+	"directories": {
+		"test": "tests"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC"
+}
